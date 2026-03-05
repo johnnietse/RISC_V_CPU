@@ -1,0 +1,24 @@
+# Quartus project output
+output_files/
+db/
+incremental_db/
+simulation/
+
+# HDL checker cache
+.hdl_checker/
+
+# ModelSim output
+work/
+transcript
+vsim.wlf
+*.vcd
+*.vstf
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+*.bak
+*.swp
+*~
