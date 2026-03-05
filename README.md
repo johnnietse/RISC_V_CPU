@@ -28,7 +28,7 @@ The MiniSRC executes instructions in a 5-cycle pipeline controlled by a rotating
 | Memory | 1024 × 32-bit block RAM |
 | ALU | CLA adder, Booth multiplier, non-restoring divider, barrel shifter, rotator |
 | I/O | 18-bit switch input, 32-bit seven-segment output |
-| Target | Altera DE2 (Cyclone II EP2C35F672C6) |
+| Target | Altera DE-series (Cyclone V 5CEBA4F23C7) |
 
 ## Project Structure
 
